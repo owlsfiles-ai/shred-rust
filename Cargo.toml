@@ -1,0 +1,10 @@
+[package]
+name = "shred-rust"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "Race-hardened clean-room rewrite of GNU shred (logical overwrite + name removal)"
+
+[profile.release]
+opt-level = 2
+strip = true
